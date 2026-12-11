@@ -54,7 +54,7 @@ const products = [
       <div class="hero-bottom">
         <div class="category-heading"><span class="desktop-category-heading">ВЫБЕРИТЕ СВОЙ РИТУАЛ</span><span class="mobile-category-heading">Линейки EXXE</span><span class="category-count">01 — 04</span></div>
         <div class="category-grid" id="categories">
-          <a v-for="category in categories" :key="category.number" :href="category.link" target="_blank" rel="noopener noreferrer" class="category-card" :style="{ backgroundImage: `url('${category.image}')` }">
+          <a v-for="category in categories" :key="category.number" :href="category.link" target="_blank" rel="noopener noreferrer" class="category-card">
             <span class="category-overlay"></span>
             <span class="category-name">{{ category.name }}</span>
             <span class="category-number">{{ category.number }}</span>
