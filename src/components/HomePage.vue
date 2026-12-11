@@ -11,13 +11,12 @@ const categories = [
   { number: '01', name: 'Уход за лицом', image: 'https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2Fd5c7d3a42f9c474ca46f40c38ecdbc6b?format=webp&width=800&height=1200', link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-sredstva-dlya-litsa.html' },
   { number: '02', name: 'Уход за волосами', image: 'https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2F2786578b341d42509f918eecc2500277?format=webp&width=800&height=1200', link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-ukhod-za-volosami.html' },
   { number: '03', name: 'Уход за телом', image: 'https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2Ff578b85373654d42b0024dcc39bf7596?format=webp&width=800&height=1200', link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-sredstva-dlya-tela.html' },
-  { number: '04', name: 'Ароматы для душа', image: 'https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2F9e00109c82fa4296b3f27e80a377628b?format=webp&width=800&height=1200', link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-sredstva-dlya-tela/exxe-parfyumirovannye-geli-dlya-dusha.html' },
-  { number: '05', name: 'Сыворотки', image: 'https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2Fa07825a8409d40df8b4840fb2873ed84?format=webp&width=800&height=1200', link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-sredstva-dlya-litsa.html' },
+  { number: '04', name: 'Сыворотки', image: 'https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2Fa07825a8409d40df8b4840fb2873ed84?format=webp&width=800&height=1200', link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-sredstva-dlya-litsa.html' },
 ]
 const mobileCategories = [
   { name: 'Уход за телом', image: categories[2].image, link: categories[2].link },
   { name: 'Уход за волосами', image: categories[1].image, link: categories[1].link },
-  { name: 'EXXE MEN', image: categories[3].image, link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-men-kosmetika-dlya-muzhchin.html' },
+  { name: 'EXXE MEN', image: 'https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2F9e00109c82fa4296b3f27e80a377628b?format=webp&width=800&height=1200', link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-men-kosmetika-dlya-muzhchin.html' },
   { name: 'Уход за лицом', image: categories[0].image, link: categories[0].link },
 ]
 const products = [
@@ -53,7 +52,7 @@ const products = [
         <button v-for="(_, index) in slides" :key="index" :class="{ active: activeSlide === index }" :aria-label="`Слайд ${index + 1}`" :aria-pressed="activeSlide === index" @click="activeSlide = index"></button>
       </div>
       <div class="hero-bottom">
-        <div class="category-heading"><span class="desktop-category-heading">ВЫБЕРИТЕ СВОЙ РИТУАЛ</span><span class="mobile-category-heading">Линейки EXXE</span><span class="category-count">01 — 05</span></div>
+        <div class="category-heading"><span class="desktop-category-heading">ВЫБЕРИТЕ СВОЙ РИТУАЛ</span><span class="mobile-category-heading">Линейки EXXE</span><span class="category-count">01 — 04</span></div>
         <div class="category-grid" id="categories">
           <a v-for="category in categories" :key="category.number" :href="category.link" target="_blank" rel="noopener noreferrer" class="category-card">
             <img class="category-image" :src="category.image" :alt="`${category.name} EXXE`" loading="lazy">
