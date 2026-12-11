@@ -1,0 +1,110 @@
+[
+  {
+    "source": "https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2Fd5c7d3a42f9c474ca46f40c38ecdbc6b?format=webp&width=800&height=1200",
+    "file": "src/shared/assets/images/image-01.webp",
+    "bytes": 8798,
+    "contentType": "image/webp"
+  },
+  {
+    "source": "https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2F2786578b341d42509f918eecc2500277?format=webp&width=800&height=1200",
+    "file": "src/shared/assets/images/image-02.webp",
+    "bytes": 18704,
+    "contentType": "image/webp"
+  },
+  {
+    "source": "https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2Ff578b85373654d42b0024dcc39bf7596?format=webp&width=800&height=1200",
+    "file": "src/shared/assets/images/image-03.webp",
+    "bytes": 8566,
+    "contentType": "image/webp"
+  },
+  {
+    "source": "https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2Fa07825a8409d40df8b4840fb2873ed84?format=webp&width=800&height=1200",
+    "file": "src/shared/assets/images/image-04.webp",
+    "bytes": 7018,
+    "contentType": "image/webp"
+  },
+  {
+    "source": "https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2F9e00109c82fa4296b3f27e80a377628b?format=webp&width=800&height=1200",
+    "file": "src/shared/assets/images/image-05.webp",
+    "bytes": 18108,
+    "contentType": "image/webp"
+  },
+  {
+    "source": "https://arvitex.ru/images/virtuemart/product/resized/шампунь%20витамин_500x0.jpg",
+    "file": "src/shared/assets/images/image-06.jpg",
+    "bytes": 16212,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://arvitex.ru/images/virtuemart/product/resized/бальзам%20витамин_500x0.jpg",
+    "file": "src/shared/assets/images/image-07.jpg",
+    "bytes": 15801,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://arvitex.ru/images/virtuemart/product/resized/EXXE%20%D0%93%D0%B5%D0%BB%D1%8C%20%D0%B4%D0%BB%D1%8F%20%D0%B4%D1%83%D1%88%D0%B0%20%D0%92%D0%B8%D1%88%D0%BD%D1%8F%20%D0%BF%D0%B0%D1%80%D1%84%D1%8E%D0%BC%2C%20400%20%D0%BC%D0%BB_500x0.jpg",
+    "file": "src/shared/assets/images/image-08.jpg",
+    "bytes": 21806,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2F0fb12f164ce5485e8643f9c8c42ac043?format=webp&width=800&height=1200",
+    "file": "src/shared/assets/images/image-09.webp",
+    "bytes": 76564,
+    "contentType": "image/webp"
+  },
+  {
+    "source": "https://images.pexels.com/photos/8128061/pexels-photo-8128061.jpeg?auto=compress&cs=tinysrgb&w=1000",
+    "file": "src/shared/assets/images/image-10.jpg",
+    "bytes": 37501,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2F470340e6a2e6465f9c996b4d4fadb19c?format=webp&width=800&height=1200",
+    "file": "src/shared/assets/images/image-11.webp",
+    "bytes": 8312,
+    "contentType": "image/webp"
+  },
+  {
+    "source": "https://images.pexels.com/photos/8128061/pexels-photo-8128061.jpeg?auto=compress&cs=tinysrgb&w=500",
+    "file": "src/shared/assets/images/image-12.jpg",
+    "bytes": 12614,
+    "contentType": "image/jpeg"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk6jFO_F.ttf",
+    "file": "src/shared/assets/fonts/font-01.ttf",
+    "bytes": 96116,
+    "contentType": "font/ttf"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk79FO_F.ttf",
+    "file": "src/shared/assets/fonts/font-02.ttf",
+    "bytes": 96200,
+    "contentType": "font/ttf"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk7PFO_F.ttf",
+    "file": "src/shared/assets/fonts/font-03.ttf",
+    "bytes": 96300,
+    "contentType": "font/ttf"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4jE-_F.ttf",
+    "file": "src/shared/assets/fonts/font-04.ttf",
+    "bytes": 96348,
+    "contentType": "font/ttf"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4aE-_F.ttf",
+    "file": "src/shared/assets/fonts/font-05.ttf",
+    "bytes": 96188,
+    "contentType": "font/ttf"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_qiTbtY.ttf",
+    "file": "src/shared/assets/fonts/font-06.ttf",
+    "bytes": 110816,
+    "contentType": "font/ttf"
+  }
+]

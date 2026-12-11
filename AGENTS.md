@@ -183,3 +183,11 @@ npm run test:unit    # Run unit tests
 - ESLint + Prettier for code quality
 - Vue DevTools integration for development debugging
 - Single-page application (SPA) architecture
+
+## Current architecture (supersedes starter paths above)
+
+Use the Feature Sliced Design layout documented in README.md. App composition,
+router and global styles live in src/app; pages compose widgets; widgets use
+entities and shared. Import slices through their index.ts public APIs and only
+from lower layers. Keep images and fonts local in src/shared/assets; record
+asset provenance in asset-sources.json. Tests are colocated as *.spec.ts.

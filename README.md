@@ -1,45 +1,39 @@
-# fusion-vue-tailwind-starter
+# EXXE
 
-This template should help get you started developing with Vue 3 in Vite.
+Сайт-витрина EXXE на Vue 3, TypeScript, Vite и Tailwind CSS.
 
-## Recommended IDE Setup
-
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
+## Запуск
 
 ```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
+npm ci
 npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
+## Feature Sliced Design
+
+- `src/app` — корневой компонент, router, глобальные стили.
+- `src/pages/home` — композиция главной страницы и тест.
+- `src/widgets` — шапка, подвал, hero, описание бренда, витрина товаров.
+- `src/entities` — данные категорий и товаров.
+- `src/shared` — локальные изображения, шрифты, общие иконки.
+- `src/main.ts` — точка входа.
+
+Импорты направлены сверху вниз: app → pages → widgets → entities → shared.
+Слайсы подключаются через публичные index.ts. Соседние слайсы одного слоя не зависят друг от друга.
+Слой features добавляется при появлении самостоятельных пользовательских сценариев.
+Локальное состояние меню и слайдера находится в widgets. Глобальные стили сохранены в app/styles.
+
+## Ассеты
+
+Изображения и шрифты находятся в src/shared/assets и обрабатываются Vite: получают хешированные имена в сборке и работают с настроенным base URL.
+Внешние загрузки изображений и Google Fonts заменены локальными файлами.
+asset-sources.json содержит исходные адреса, типы и размеры скачанных ресурсов.
+Ссылки на каталог и контакты Arvitex сохранены как навигация.
+
+## Проверки
 
 ```sh
 npm run build
-```
-
-### Run Unit Tests with [Vitest](https://vitest.dev/)
-
-```sh
-npm run test:unit
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
+npm run test:unit -- --run
+npx eslint .
 ```
