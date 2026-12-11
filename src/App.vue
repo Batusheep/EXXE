@@ -4,6 +4,12 @@ const menuOpen = ref(false)
 </script>
 
 <template>
+  <div class="product-marquee" aria-label="Ассортимент EXXE">
+    <div class="marquee-track">
+      <span>Шампуни и бальзамы</span><i>✳</i><span>Гели для душа</span><i>✳</i><span>Средства 3 в 1</span><i>✳</i><span>Бурлящие шары для ванны</span><i>✳</i><span>Уход за лицом и телом</span><i>✳</i><span>Ароматы EXXE Hello</span><i>✳</i>
+      <span aria-hidden="true">Шампуни и бальзамы</span><i aria-hidden="true">✳</i><span aria-hidden="true">Гели для душа</span><i aria-hidden="true">✳</i><span aria-hidden="true">Средства 3 в 1</span><i aria-hidden="true">✳</i><span aria-hidden="true">Бурлящие шары для ванны</span><i aria-hidden="true">✳</i><span aria-hidden="true">Уход за лицом и телом</span><i aria-hidden="true">✳</i><span aria-hidden="true">Ароматы EXXE Hello</span><i aria-hidden="true">✳</i>
+    </div>
+  </div>
   <header class="site-header">
     <a href="#top" class="logo" aria-label="EXXE — на главную">EXXE<span>®</span></a>
     <nav class="desktop-nav" aria-label="Основная навигация">
