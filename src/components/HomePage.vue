@@ -3,7 +3,7 @@ import { ref } from 'vue'
 
 const activeSlide = ref(0)
 const slides = [
-  { eyebrow: 'BEAUTY. CARE. CONFIDENCE.', title: 'Красота&nbsp;начинается с&nbsp;заботы&nbsp;о&nbsp;себе', text: 'Современная косметика для ежедневных ритуалов, которые хочется повторять.' },
+  { eyebrow: 'BEAUTY. CARE. CONFIDENCE.', title: 'Красота начинается с заботы о себе', text: 'Современная косметика для ежедневных ритуалов, которые хочется повторять.' },
   { eyebrow: 'A LITTLE MOMENT FOR YOU.', title: 'Время, которое принадлежит только вам', text: 'Текстуры, ароматы и формулы, которые превращают уход в удовольствие.' },
   { eyebrow: 'EVERYDAY BEAUTY RITUALS.', title: 'Ваша красота — в ваших привычках', text: 'Продуманный уход на каждый день для всей семьи.' },
 ]
