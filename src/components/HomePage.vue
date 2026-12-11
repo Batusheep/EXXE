@@ -8,10 +8,11 @@ const slides = [
   { eyebrow: 'EVERYDAY BEAUTY RITUALS.', title: 'Ваша красота — в ваших привычках', text: 'Продуманный уход на каждый день для всей семьи.' },
 ]
 const categories = [
-  { number: '01', name: 'Уход за лицом', image: 'https://images.pexels.com/photos/7005938/pexels-photo-7005938.jpeg?auto=compress&cs=tinysrgb&w=700', link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-sredstva-dlya-litsa.html' },
-  { number: '02', name: 'Уход за волосами', image: 'https://images.pexels.com/photos/3738339/pexels-photo-3738339.jpeg?auto=compress&cs=tinysrgb&w=700', link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-ukhod-za-volosami.html' },
-  { number: '03', name: 'Уход за телом', image: 'https://images.pexels.com/photos/7262773/pexels-photo-7262773.jpeg?auto=compress&cs=tinysrgb&w=700', link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-sredstva-dlya-tela.html' },
-  { number: '04', name: 'Ароматы для душа', image: 'https://images.pexels.com/photos/8128061/pexels-photo-8128061.jpeg?auto=compress&cs=tinysrgb&w=700', link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-sredstva-dlya-tela/exxe-parfyumirovannye-geli-dlya-dusha.html' },
+  { number: '01', name: 'Уход за лицом', image: 'https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2Fd5c7d3a42f9c474ca46f40c38ecdbc6b?format=webp&width=800&height=1200', link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-sredstva-dlya-litsa.html' },
+  { number: '02', name: 'Уход за волосами', image: 'https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2F2786578b341d42509f918eecc2500277?format=webp&width=800&height=1200', link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-ukhod-za-volosami.html' },
+  { number: '03', name: 'Уход за телом', image: 'https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2Ff578b85373654d42b0024dcc39bf7596?format=webp&width=800&height=1200', link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-sredstva-dlya-tela.html' },
+  { number: '04', name: 'Ароматы для душа', image: 'https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2F9e00109c82fa4296b3f27e80a377628b?format=webp&width=800&height=1200', link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-sredstva-dlya-tela/exxe-parfyumirovannye-geli-dlya-dusha.html' },
+  { number: '05', name: 'Сыворотки', image: 'https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2Fa07825a8409d40df8b4840fb2873ed84?format=webp&width=800&height=1200', link: 'https://arvitex.ru/katalog/kosmetika-dlya-vsej-semi/exxe-sredstva-dlya-litsa.html' },
 ]
 const mobileCategories = [
   { name: 'Уход за телом', image: categories[2].image, link: categories[2].link },
@@ -52,9 +53,9 @@ const products = [
         <button v-for="(_, index) in slides" :key="index" :class="{ active: activeSlide === index }" :aria-label="`Слайд ${index + 1}`" :aria-pressed="activeSlide === index" @click="activeSlide = index"></button>
       </div>
       <div class="hero-bottom">
-        <div class="category-heading"><span class="desktop-category-heading">ВЫБЕРИТЕ СВОЙ РИТУАЛ</span><span class="mobile-category-heading">Линейки EXXE</span><span class="category-count">01 — 04</span></div>
+        <div class="category-heading"><span class="desktop-category-heading">ВЫБЕРИТЕ СВОЙ РИТУАЛ</span><span class="mobile-category-heading">Линейки EXXE</span><span class="category-count">01 — 05</span></div>
         <div class="category-grid" id="categories">
-          <a v-for="category in categories" :key="category.number" :href="category.link" target="_blank" rel="noopener noreferrer" class="category-card">
+          <a v-for="category in categories" :key="category.number" :href="category.link" target="_blank" rel="noopener noreferrer" class="category-card" :style="{ backgroundImage: `url('${category.image}')` }">
             <span class="category-overlay"></span>
             <span class="category-name">{{ category.name }}</span>
             <span class="category-number">{{ category.number }}</span>
