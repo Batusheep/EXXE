@@ -9,7 +9,7 @@ export default defineConfig({
   base: process.env.NODE_ENV === 'production' ? '/EXXE/' : '/',
   build: {
     rollupOptions: {
-      input: fileURLToPath(new URL('./index.dev.html', import.meta.url)),
+      input: fileURLToPath(new URL('./index.html', import.meta.url)),
     },
   },
   plugins: [
@@ -27,3 +27,4 @@ export default defineConfig({
     },
   },
 })
+
