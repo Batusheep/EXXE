@@ -24,6 +24,7 @@ const products = [
   <main>
     <section class="hero" id="top">
       <div class="hero-image" aria-hidden="true"></div>
+      <img class="hero-product" src="https://cdn.builder.io/api/v1/image/assets%2F7ddd0f2ca2eb4ae8a57e970591e980c5%2F0fb12f164ce5485e8643f9c8c42ac043?format=webp&width=800&height=1200" alt="Коллекция средств EXXE для ухода за телом" fetchpriority="high">
       <div class="hero-wash" aria-hidden="true"></div>
       <div class="hero-content">
         <div class="hero-copy" :key="activeSlide">
